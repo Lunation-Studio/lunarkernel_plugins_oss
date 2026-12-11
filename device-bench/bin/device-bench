@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+case "$0" in
+    /*) entry_path=$0 ;;
+    *) entry_path=$PWD/$0 ;;
+esac
+plugin_dir=$(CDPATH= cd -P "$(dirname "$entry_path")/.." && pwd)
+export PYTHONPATH="$plugin_dir${PYTHONPATH:+:$PYTHONPATH}"
+exec "${DEVICE_BENCH_PYTHON:-python3}" -m device_bench.plugin "$@"

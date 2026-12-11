@@ -1,0 +1,11 @@
+name = "LunarKernel plugins"
+description = "Official lunar plugins"
+id = "lunar-plugins"
+plugins = [
+  "device-bench",
+]
+schema = 1
+visibility = "public"
+
+[license]
+spdx = "Apache-2.0"
