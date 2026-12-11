@@ -1,7 +1,5 @@
 # device-bench host contract v1
 
-Chinese copy: [CONTRACT.zh-CN.md](CONTRACT.zh-CN.md).
-
 `device-bench` runs on the host. It imports data collected on the phone, computes metrics and statistics, and generates reports. The collector must supply a raw run directory in the format defined in section 1.
 
 ## 1. Raw run directory (written by the collector, read-only on the host)
